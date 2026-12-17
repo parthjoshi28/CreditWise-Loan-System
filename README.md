@@ -1,0 +1,1 @@
+ It is a classification model that predicts whether a loan will be approved or rejected based on multiple features.
